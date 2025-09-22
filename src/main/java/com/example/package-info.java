@@ -6,7 +6,7 @@
     ),
   schemaConfigurations = {
     @JsonSchemaConfiguration(
-      schemaId = "https://example.com/schema/inner",
+      schemaId = "https://example.com/schema/inner.schema.json",
       javaTypeQualifiedName = "com.example.Inner"
     )
   }
