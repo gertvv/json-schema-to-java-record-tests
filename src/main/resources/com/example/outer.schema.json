@@ -6,11 +6,26 @@
     "inners": {
       "type": "array",
       "items": {
-        "$ref": "classpath:/com/example/inner.schema.json"
+        "$ref": "#/$defs/inner.schema.json"
       }
     }
   },
   "required": [
     "inners"
-  ]
+  ],
+  "$defs": {
+    "inner.schema.json": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "https://example.com/schema/inner.schema.json",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ]
+    }
+  }
 }
