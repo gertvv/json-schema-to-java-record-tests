@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schema/outer.schema.json",
+  "type": "object",
+  "properties": {
+    "inners": {
+      "type": "array",
+      "items": {
+        "$ref": "classpath:/com/example/inner.schema.json"
+      }
+    }
+  },
+  "required": [
+    "inners"
+  ]
+}
