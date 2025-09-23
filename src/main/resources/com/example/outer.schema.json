@@ -6,7 +6,7 @@
     "inners": {
       "type": "array",
       "items": {
-        "$ref": "classpath:/com/example/inner.schema.json"
+        "$ref": "classpath:/com/example/outer.schema.json"
       }
     }
   },
