@@ -2,30 +2,26 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://example.com/schema/outer.schema.json",
   "type": "object",
+  "required": [ "inners" ],
   "properties": {
     "inners": {
       "type": "array",
       "items": {
-        "$ref": "#/$defs/inner.schema.json"
+        "$ref": "inner.schema.json"
       }
     }
   },
-  "required": [
-    "inners"
-  ],
   "$defs": {
-    "inner.schema.json": {
+    "https://example.com/schema/inner.schema.json": {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
       "$id": "https://example.com/schema/inner.schema.json",
       "type": "object",
+      "required": [ "name" ],
       "properties": {
         "name": {
           "type": "string"
         }
-      },
-      "required": [
-        "name"
-      ]
+      }
     }
   }
 }
